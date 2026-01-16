@@ -1,0 +1,11 @@
+{
+    "default_method": "Very Secure (7 passes)",
+    "autosave_cert": false,
+    "autosave_path": "C:\\Users/Documents",
+    "protected_folders": [
+        "C:\\WINDOWS"
+    ],
+    "is_dark_mode": true,
+    "language": "en",
+    "wipe_all_password_hash": "745df0ca1b320d4ae9a0fec0872cbe230453cd6aa1285c11355fe2ce5e7bb2e1"
+}
